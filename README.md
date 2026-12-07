@@ -201,6 +201,7 @@ Each plugin follows the standard OpenClaw plugin structure (`openclaw.plugin.jso
 
 ### Analytics & Logging
 
+- **[Work Address agent tracker](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker-openclaw)** by [Work Address](https://github.com/work-address) — Records OpenClaw run time against a client project. Install with `openclaw plugins install @work-address/agent-tracker-openclaw`.
 - **[openclaw-posthog](https://github.com/PostHog/openclaw-posthog)** — Query PostHog analytics — check feature flags, search events, and pull funnel/retention data into agent context.
 - **[openclaw-sentry-tools](https://github.com/getsentry/openclaw-sentry-tools)** — Query Sentry for recent errors, resolve issues, and pull stack traces into context for faster debugging.
 
