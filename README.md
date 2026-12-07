@@ -143,6 +143,9 @@ Each plugin follows the standard OpenClaw plugin structure (`openclaw.plugin.jso
 | Plugin | Author | Stars | Description |
 |--------|--------|-------|-------------|
 | [@composio/openclaw-plugin](https://www.npmjs.com/package/@composio/openclaw-plugin) | Composio | — | Access 1000+ third-party tools (Gmail, Slack, GitHub, Notion, Linear, Jira, HubSpot, Salesforce, Google Drive, etc.) via Composio's MCP server. Single plugin, one API key. |
+| [openclaw-autom](https://github.com/automdev/openclaw-autom) | automdev | — | web_search provider for Google, Bing, Brave and DuckDuckGo results through the Autom SERP API. |
+| [openclaw-capturekit](https://github.com/capturekitdev/openclaw-capturekit) | capturekitdev | — | web_fetch provider that renders pages in a browser and returns Markdown, plus a screenshot tool. |
+| [openclaw-piloterr](https://github.com/piloterr/openclaw-piloterr) | piloterr | — | web_search and web_fetch providers plus piloterr_search and piloterr_scrape tools for the Piloterr API. |
 
 ## Other Notable Plugins
 
