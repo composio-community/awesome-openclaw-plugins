@@ -152,6 +152,7 @@ Each plugin follows the standard OpenClaw plugin structure (`openclaw.plugin.jso
 - **[clawdbot-feishu](https://github.com/m1heng/clawdbot-feishu)** — Feishu/Lark channel with Stream mode, AI cards, and docs/wiki tools for enterprise collaboration.
 - **[openclaw-channel-dingtalk](https://github.com/soimy/openclaw-channel-dingtalk)** — DingTalk enterprise bot with Stream mode and interactive cards.
 - **[openclaw-xmtp](https://github.com/flooredApe/openclaw-xmtp)** — XMTP wallet messaging for AI agents — Web3 native communication channel.
+- **[mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp)** — Streamable HTTP MCP server (`https://mcpmails.com/mcp`) and Agent Skills for real physical USPS mail (postcards, First-Class letters, Certified Mail + Electronic Return Receipt, checks, EDDM) and custom-domain agent email, settled via Stripe or HTTP x402 Base USDC.
 - **[OpenClaw-IRC-Plugin](https://github.com/kcherry497/OpenClaw-IRC-Plugin)** — IRC interface with KISS security principles.
 - **[clawdtalk-client](https://github.com/team-telnyx/clawdtalk-client)** — Voice calling and SMS via Telnyx with calendar and Jira integration. Real-time WebSocket speech transcription. Free tier: 10 min voice + 100 SMS/day.
 
