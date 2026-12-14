@@ -171,6 +171,7 @@ Each plugin follows the standard OpenClaw plugin structure (`openclaw.plugin.jso
 ### Health & Wellness
 
 - **[OuraClaw](https://github.com/rickybloomfield/OuraClaw)** — Oura Ring integration providing sleep, readiness, and activity data to your OpenClaw agent.
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — 5 installable `SKILL.md` clinical & nutrition skills paired with a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), 16 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), and a 15-language medical reference directory (CC BY 4.0).
 
 ### Database & Storage
 
