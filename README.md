@@ -212,6 +212,7 @@ Each plugin follows the standard OpenClaw plugin structure (`openclaw.plugin.jso
 - **[hyperspell-openclaw](https://github.com/hyperspell/hyperspell-openclaw)** — Context and memory enhancement via Hyperspell. Syncs markdown files from agent workspace memory to Hyperspell for enhanced context.
 - **[openclaw-cron-scheduler](https://github.com/bmbsystemsdir/openclaw-cron-scheduler)** — Schedule recurring agent tasks with cron expressions. Persistent across restarts with SQLite-backed job storage.
 - **[openclaw-i18n-helper](https://github.com/AkariGroup/openclaw-i18n-helper)** — Internationalization helper — extract translatable strings, check for missing translations, and generate locale files.
+- **[bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp)** — 8 modular Agent Skills and Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) exposing 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, mix QC, DJ/stage rig, tuner, and MIDI tools on `tools.bump.fm` (free Bump.fm Artist Account).
 
 ---
 
