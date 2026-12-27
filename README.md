@@ -210,6 +210,7 @@ Each plugin follows the standard OpenClaw plugin structure (`openclaw.plugin.jso
 - **[openclaw-model-selector](https://github.com/bmbsystemsdir/openclaw-model-selector)** — Smart model routing with confirmation dialogs and auto-return to default model after task completion.
 - **[openclaw-better-gateway](https://github.com/ThisIsJeron/openclaw-better-gateway)** — Enhanced gateway UI with auto-reconnect and status indicator.
 - **[hyperspell-openclaw](https://github.com/hyperspell/hyperspell-openclaw)** — Context and memory enhancement via Hyperspell. Syncs markdown files from agent workspace memory to Hyperspell for enhanced context.
+- **[martllm-openclaw](https://github.com/AL-Global-Org/martllm-openclaw)** — MartLLM media and chat models: make pictures, video, voice-overs and music from the agent chat, and use MartLLM as a model provider, with one MartLLM account. MIT, by MartLLM (the vendor). Install with `openclaw plugins install clawhub:openclaw-plugin-martllm`.
 - **[openclaw-cron-scheduler](https://github.com/bmbsystemsdir/openclaw-cron-scheduler)** — Schedule recurring agent tasks with cron expressions. Persistent across restarts with SQLite-backed job storage.
 - **[openclaw-i18n-helper](https://github.com/AkariGroup/openclaw-i18n-helper)** — Internationalization helper — extract translatable strings, check for missing translations, and generate locale files.
 
