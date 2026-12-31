@@ -212,6 +212,7 @@ Each plugin follows the standard OpenClaw plugin structure (`openclaw.plugin.jso
 - **[hyperspell-openclaw](https://github.com/hyperspell/hyperspell-openclaw)** — Context and memory enhancement via Hyperspell. Syncs markdown files from agent workspace memory to Hyperspell for enhanced context.
 - **[openclaw-cron-scheduler](https://github.com/bmbsystemsdir/openclaw-cron-scheduler)** — Schedule recurring agent tasks with cron expressions. Persistent across restarts with SQLite-backed job storage.
 - **[openclaw-i18n-helper](https://github.com/AkariGroup/openclaw-i18n-helper)** — Internationalization helper — extract translatable strings, check for missing translations, and generate locale files.
+- **[r7claw](https://github.com/R7lab/r7claw)** — Zero-key plugin by R7Lab for 20 live read-only MCP intelligence feeds (Korea Naver/Musinsa/Kimchi, Crypto Safety & DeFi, YC, TrustMRR, Substack, Hacker News, arXiv, Prediction Markets, GEO/PQC).
 
 ---
 
